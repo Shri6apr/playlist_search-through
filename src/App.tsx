@@ -170,10 +170,9 @@ const handleFetch = async () => {
   // ----------------------
   return (
     <section className="bg-yellow-200 border-4 border-black p-6 rounded-md shadow-[8px_8px_0px_0px_black] max-w-2xl mx-auto transform hover:shadow-[12px_12px_0px_0px_black] transition-shadow duration-200 ease-in-out flex flex-col gap-4">
-
-<h2 className="text-3xl font-mono font-bold text-black text-center">
-    🎬 My Watch Later Search
-  </h2>
+      <h2 className="text-3xl font-mono font-bold text-black text-center">
+        🎬 Search My Playlist
+      </h2>
       <Button
         onClick={handleFetch}
         className="w-full px-6 py-3 font-bold text-white bg-blue-600 rounded-lg shadow-md hover:bg-blue-500 transition-all duration-300"
@@ -235,7 +234,8 @@ const handleFetch = async () => {
       {!allVideos.length && !isLoading && !error && (
         <p className="text-gray-600 text-center py-4">
           Click "Fetch/Refresh My Playlist" to load your Watch Later videos.
-          <br />*Make sure you are on your YouTube Watch Later playlist page.*
+          <br />
+          *Make sure you are on your YouTube Watch Later playlist page.*
         </p>
       )}
     </section>
